@@ -15,6 +15,7 @@ body{
     background: rgb(221, 121, 50);
 }
 .container{
+    perspective: 600px;   /* gives the dice real depth while it turns */
     display: grid;
     place-items: center;
     width: 250px;
